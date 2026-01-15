@@ -1,0 +1,25 @@
+{
+  "name": "swtestingweek1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OlliAlaluukas/swtestingWeek1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/OlliAlaluukas/swtestingWeek1/issues"
+  },
+  "homepage": "https://github.com/OlliAlaluukas/swtestingWeek1#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
